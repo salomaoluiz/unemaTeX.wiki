@@ -1,0 +1,2 @@
+# unemaTeX Wiki
+Bem vindo ao Wiki do **unemaTeX**, nele irei informar como utilizar desta ferramenta, e como realizar a maioria dos comandos, para que você possa focar principalmente no desenvolvimento do seu trabalho, e não com normas técnicas e comando complexos.
