@@ -10,7 +10,7 @@ Para baixar o TeXstudio siga para o site que está logo acima, você terá a seg
 Realize o download do arquivo e instale em seu computador normalmente, ao abri-lo a tela inicial é a seguinte:
 ![](https://github.com/salomaoluiz/LaTeXModel/blob/master/imagens/Capitulo_1/TeXstudio.PNG)
 
-Você pode abrir um arquivo indo em **file** e em **Open** que ficam no canto superior esquerdo do programa, ou indo até o arquivo e o abrindo normalmente.
+Você pode abrir um arquivo indo em **file** e em **Open** que ficam no canto superior esquerdo do programa, ou indo até o arquivo e o abrindo normalmente, o formato de arquivo no TeXStudio é o .tex, ao extrair o modelo você terá um arquivo com está extensão na pasta inicial.
 
 ## Baixando o MikTeX
 Para realizar o download do MikTeX é preciso ir até o [link](https://miktex.org/) e terá a seguinte imagem:
